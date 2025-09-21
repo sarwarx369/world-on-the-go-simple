@@ -1,0 +1,19 @@
+.cards {
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.card {
+  border: 2px solid greenyellow;
+  padding: 5%;
+}
+button {
+  background-color: rgb(199, 220, 220);
+  border-radius: 15%;
+  height: 30px;
+  margin-bottom: 10px;
+}
+.visitedback {
+  background-color: rgb(160, 95, 147);
+}
